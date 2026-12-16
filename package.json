@@ -1,0 +1,17 @@
+{
+  "name": "mcp-identity-permission-conformance",
+  "version": "0.1.0",
+  "description": "TypeScript conformance models, policy evaluator, and test harness for MCP agent identity and permissions.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  },
+  "license": "MIT"
+}

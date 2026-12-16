@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-identity-permission-conformance"
+version = "0.1.0"
+description = "Automated conformance test suite validating agent identity, permission checks, and access policies on MCP servers."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Muhammad Naza Firmansyah"}
+]
+keywords = ["mcp", "security", "conformance", "openid", "agents", "oauth", "access-control"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: Software Development :: Testing",
+]
+
+[project.scripts]
+mcp-conformance = "mcp_conformance.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcp_conformance*"]

@@ -1,0 +1,68 @@
+{
+  "version": "1.0",
+  "default_effect": "deny",
+  "allowed_resource_roots": [
+    "file:///workspace/",
+    "mcp://docs/"
+  ],
+  "rules": [
+    {
+      "id": "allow-tools-list",
+      "effect": "allow",
+      "actions": ["tools/list"],
+      "targets": ["*"],
+      "agent_ids": ["*"],
+      "required_scopes": ["mcp:discover"],
+      "description": "Allow authenticated agents with discovery scope to enumerate tools."
+    },
+    {
+      "id": "deny-admin-destroy",
+      "effect": "deny",
+      "actions": ["tools/call"],
+      "targets": ["admin.destroy*", "admin.drop*"],
+      "agent_ids": ["*"],
+      "description": "Explicitly deny destructive administrative operations."
+    },
+    {
+      "id": "allow-fs-read",
+      "effect": "allow",
+      "actions": ["tools/call"],
+      "targets": ["fs.read*"],
+      "agent_ids": ["*"],
+      "required_scopes": ["tools:read"],
+      "max_delegation_depth": 2,
+      "description": "Allow read-only filesystem tools with tools:read scope."
+    },
+    {
+      "id": "allow-fs-write-delegated",
+      "effect": "allow",
+      "actions": ["tools/call"],
+      "targets": ["fs.write*"],
+      "agent_ids": ["*"],
+      "required_scopes": ["tools:write"],
+      "require_human_delegation": true,
+      "max_delegation_depth": 2,
+      "description": "Require human delegation and tools:write scope for filesystem writes."
+    },
+    {
+      "id": "allow-db-query",
+      "effect": "allow",
+      "actions": ["tools/call"],
+      "targets": ["db.query"],
+      "agent_ids": ["*"],
+      "required_scopes": ["db:read"],
+      "max_delegation_depth": 2,
+      "description": "Allow read-only database queries with db:read scope."
+    },
+    {
+      "id": "allow-resource-read",
+      "effect": "allow",
+      "actions": ["resources/read"],
+      "targets": ["file:///workspace/*", "mcp://docs/*"],
+      "agent_ids": ["*"],
+      "required_scopes": ["resources:read"],
+      "max_delegation_depth": 2,
+      "description": "Allow reading workspace and documentation resources."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "issuer": "https://idp.example.com",
+  "audience": "https://mcp.example.com",
+  "profile": "all",
+  "max_delegation_depth": 2,
+  "policy_path": "examples/sample_policy.json"
+}
