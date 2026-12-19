@@ -1,5 +1,7 @@
 # MCP Identity & Permission Conformance Test Suite
 
+[![CI](https://github.com/nazaa-arch/mcp-identity-permission-conformance/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/mcp-identity-permission-conformance/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Automated conformance test suite validating AI agent identity tokens, RFC 8693 delegation chains, least-privilege permission checks, and access policies on Model Context Protocol (MCP) servers.
 
 Inspired by **OpenID Foundation & Gartner** AI agent security interoperability testing, this repository provides a zero-dependency Python CLI test harness alongside a mirror TypeScript library for integrating conformance checks into MCP gateways and CI pipelines.
