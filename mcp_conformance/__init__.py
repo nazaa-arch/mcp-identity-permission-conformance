@@ -31,7 +31,7 @@ from .suite import (
 )
 from .target import HttpMCPTarget, MCPResponse, MCPTarget, MockMCPServer, MockMCPTarget
 
-__version__ = "0.1.0"
+__version__ = "1.0.0"
 
 __all__ = [
     "AgentIdentity",

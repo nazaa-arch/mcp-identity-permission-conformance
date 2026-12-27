@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mcp-identity-permission-conformance"
-version = "0.1.0"
+version = "1.0.0"
 description = "Automated conformance test suite validating agent identity, permission checks, and access policies on MCP servers."
 readme = "README.md"
 license = {text = "MIT"}
